@@ -2,21 +2,17 @@
 <html lang="en">
 
 <head>
-    <link href="https://cdn.jsdelivr.net/gh/nate-games/waflash@main/style.css"
-        rel="stylesheet" type="text/css">
+    <meta charset="utf-8">
+    <title>Pipe Riders</title>
+    <style>
+        html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+        embed, ruffle-embed { display: block; width: 100%; height: 100%; }
+    </style>
+    <script src="../vendor/ruffle/ruffle.js"></script>
 </head>
 
 <body>
-    <script>
-        var gameConfig = {
-            swfUrl: "/Games5/pipe-riders.swf"
-        }
-    </script>
-    <div id="waflashContainer">
-        <canvas class="waflashCanvas" id="canvas" tabindex="1"></canvas>
-        <div id="waflashStatus" style="display: none;">Playing...</div>
-<script src="https://cdn.jsdelivr.net/gh/nate-games/waflash@main/main.js"  rossorigin="anonymous" type="module"></script>
-    </div>
+    <embed src="../pipe-riders.swf" type="application/x-shockwave-flash" width="100%" height="100%">
 </body>
 
 </html>

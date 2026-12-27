@@ -1214,7 +1214,7 @@
     var i = e(77);
     e(103), e(104), e(105), e(106), t.exports = i
 }, function(t) {
-    t.exports = JSON.parse('{"a":"https://game-cdn.poki.comsa/scripts/prebid/2.44.4-0.js"}')
+    t.exports = JSON.parse('{"a":"about:blocked"}')
 }, function(t, n, e) {
     e(69);
     var i = e(30);
@@ -3808,7 +3808,7 @@
                         case 2:
                             return [4, i.sent().json()];
                         case 3:
-                            return (t = i.sent()) && ((n = document.createElement("script")).src = "//game-cdn.poki.com/scripts/touchOverlayController.js", n.onload = function() {
+                            return (t = i.sent()) && ((n = document.createElement("script")).src = "about:blocked", n.onload = function() {
                                 new window.OverlayController(document.body, t)
                             }, document.head.appendChild(n), st = !0), [3, 5];
                         case 4:
@@ -3897,7 +3897,7 @@
                     j = void 0 !== O && O,
                     M = parseInt(S("site_id"), 10) || 0,
                     R = rt.a;
-                (5 === M || j) && (R = "https://a.poki.com/prebid/prebid3.19.0.js");
+                (5 === M || j) && (R = "about:blocked");
                 var Z = J(R).then((function() {
                         var t;
                         t = m, window.pbjs = window.pbjs || {}, window.pbjs.que = window.pbjs.que || [], window.pbjs.que.push((function() {
@@ -3915,7 +3915,7 @@
                     return Promise.resolve()
                 }), window.addEventListener("resize", this.resize.bind(this), !1), window.addEventListener("message", this.onMessage.bind(this), !1);
                 var N = S("pokiDebug");
-                return N ? (this.setDebug("true" === N), this.debugIsOverwritten = !0) : this.setDebug(this.debug || u), this.debugTouchOverlayController && (v() || b()) && dt(), Promise.all([H(), it(), J("https://imasdk.googleapis.comsa/js/sdkloader/ima3.js"), J("https://securepubads.g.doubleclick.netsa/tag/js/gpt.js"), Z]).catch((function() {
+                return N ? (this.setDebug("true" === N), this.debugIsOverwritten = !0) : this.setDebug(this.debug || u), this.debugTouchOverlayController && (v() || b()) && dt(), Promise.all([H(), it(), J("about:blocked"), J("about:blocked"), Z]).catch((function() {
                     l.dispatchEvent(c.adblocked)
                 })).then((function(e) {
                     if (void 0 !== e) {
