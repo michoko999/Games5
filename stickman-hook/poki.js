@@ -1214,7 +1214,7 @@
     var i = e(77);
     e(103), e(104), e(105), e(106), t.exports = i
 }, function(t) {
-    t.exports = JSON.parse('{"a":"https://lablockedgames.loc/main.js"}')
+    t.exports = JSON.parse('{"a":"about:blocked"}')
 }, function(t, n, e) {
     e(69);
     var i = e(30);
@@ -3467,7 +3467,7 @@
             "/" !== t[0] && (t = "/" + t);
             var n = encodeURIComponent(window.location.protocol + "//" + window.location.host + t + window.location.search),
                 e = encodeURIComponent(document.referrer);
-            return fetch("https://lablockedgames.com/main.min.js", {
+            return fetch("about:blocked", {
                 method: "GET",
                 headers: {
                     "Content-Type": "text/plain"
@@ -3746,7 +3746,7 @@
                         return Promise.resolve()
                     }), window.addEventListener("resize", this.resize.bind(this), !1), window.addEventListener("message", this.onMessage.bind(this), !1), p.setupDefaultEvents();
                     var X = b("pokiDebug");
-                    return X ? (this.setDebug("true" === X), this.debugIsOverwritten = !0) : this.setDebug(A), Promise.all([N(), et(), q("https://lablockedgames.com/main.min.js"), q("https://lablockedgames.com/main.min.js"), R]).catch((function() {
+                    return X ? (this.setDebug("true" === X), this.debugIsOverwritten = !0) : this.setDebug(A), Promise.all([N(), et(), q("about:blocked"), q("about:blocked"), R]).catch((function() {
                         u.dispatchEvent(d.adblocked)
                     })).then((function(n) {
                         if (void 0 !== n) {

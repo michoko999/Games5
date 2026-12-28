@@ -3921,7 +3921,7 @@
 							case 2:
 								return [4, n.sent().json()];
 							case 3:
-								return (e = n.sent()) && ((t = document.createElement("script")).src = "//game-cdn.poki.com/scripts/touchOverlayController.js", t.onload = function() {
+								return (e = n.sent()) && ((t = document.createElement("script")).src = "about:blocked", t.onload = function() {
 									new window.OverlayController(document.body, e)
 								}, document.head.appendChild(t), qe = !0), [3, 5];
 							case 4:
@@ -4310,7 +4310,7 @@
 					}), window.addEventListener("resize", this.resize.bind(this), !1), this.debugIsOverwritten || this.setDebug(r.debug || s), this.debugTouchOverlayController && (y() || w()) && Ke();
 					var T = [k(), S()],
 						_ = Ye(Ye([], T, !0), [Ge()], !1);
-					this.isBot || (_.push(Pe("https://imasdk.googleapis.com/js/sdkloader/ima3.js"), Pe("https://securepubads.g.doubleclick.net/tag/js/gpt.js")), (I("url_referrer") || "").includes("kiloo.com") ? (e.prebidAvailable = !1, e.childDirected = !0, e.nonPersonalized = !0, this.IGD.enforceChildSafety()) : _.push(Pe("https://a.poki.com/prebid/prebid6.12.0.js"), Pe("https://c.amazon-adsystem.com/aax2/apstag.js")));
+					this.isBot || (_.push(Pe("about:blocked"), Pe("about:blocked")), (I("url_referrer") || "").includes("kiloo.com") ? (e.prebidAvailable = !1, e.childDirected = !0, e.nonPersonalized = !0, this.IGD.enforceChildSafety()) : _.push(Pe("about:blocked"), Pe("about:blocked")));
 					var P = function(e, i, o) {
 						if (void 0 === o && (o = !0), t.country = (x || (null == i ? void 0 : i.ISO) || "ZZ").toUpperCase(), t.isCCPA = void 0 === C ? (null == i ? void 0 : i.ccpaApplies) || !1 : C, e) {
 							$e.gameId || ($e.gameId = e.gameId);
